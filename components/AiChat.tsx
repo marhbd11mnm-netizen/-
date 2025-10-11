@@ -76,7 +76,7 @@ const AiChat: React.FC<AiChatProps> = ({ onClose }) => {
             <div className="flex items-center justify-between p-4 border-b bg-gray-50 rounded-t-2xl">
                 <div className="flex items-center gap-3">
                     <LogoIcon className="h-8 w-8 text-blue-600" />
-                    <h3 className="text-lg font-bold text-gray-800">مساعد النجاح الذكي</h3>
+                    <h3 className="text-lg font-bold text-gray-800">المساعد التعليمي الذكي</h3>
                 </div>
                 <button onClick={onClose} className="text-gray-400 hover:text-gray-600">
                     <CloseIcon className="w-6 h-6" />

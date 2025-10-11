@@ -53,13 +53,13 @@ const WelcomeSequence: React.FC<WelcomeSequenceProps> = ({ onFinish }) => {
             <img src="https://picsum.photos/150/150" alt="المؤسس" className="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-lg"/>
             <h2 className="text-3xl font-bold text-white mb-2">مؤسسة عبد المنعم محمد عماره</h2>
             <p className="text-lg text-gray-100 mb-6">
-              ابن قرية شبراتنا، يقدم لكم "منصة النجاح" كرؤية تعليمية تهدف لإلهام كل طالب نحو تحقيق أقصى إمكانياته.
+              ابن قرية شبراتنا، يقدم لكم "منصة عبد المنعم التعليمية" كرؤية تعليمية تهدف لإلهام كل طالب نحو تحقيق أقصى إمكانياته.
             </p>
             <button
                 onClick={handleStart}
                 className="px-10 py-4 text-xl font-bold text-white bg-blue-600 rounded-lg shadow-lg hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300 transition-all duration-300 transform hover:scale-110"
             >
-                ابدأ رحلة النجاح
+                ابدأ رحلتك التعليمية
             </button>
           </div>
         );

@@ -16,7 +16,7 @@ const Header: React.FC<HeaderProps> = ({ onGoHome }) => {
                     className="flex items-center gap-3 cursor-pointer group"
                 >
                     <LogoIcon className="h-10 w-10 text-blue-600 group-hover:animate-pulse"/>
-                    <h1 className="text-2xl font-bold text-gray-800 group-hover:text-blue-600 transition-colors">منصة النجاح</h1>
+                    <h1 className="text-2xl font-bold text-gray-800 group-hover:text-blue-600 transition-colors">منصة عبد المنعم التعليمية</h1>
                 </div>
                 <div className="flex items-center gap-4">
                     <button 
